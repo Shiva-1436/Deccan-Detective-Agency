@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #111;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.4);
+  border-radius: 3px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+
+
+
+
+/* 
+
+
+> 💡 **Why this file?** `index.css` is the **global stylesheet** — these styles apply everywhere in the app. Things like `margin: 0`, `box-sizing`, and the Google Fonts import live here.
+
+---
+
+### Now create the folder structure
+
+Inside `src/`, manually create these folders and empty files:
+```
+src/
+  components/       ← folder (create it)
+  pages/            ← folder (create it)
+  data/             ← folder (create it)
+  assets/
+    images/         ← folder (create it)
+  App.jsx           ← already exists
+  main.jsx          ← already exists
+  index.css         ← already exists (you just replaced it) */
